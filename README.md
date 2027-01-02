@@ -4,6 +4,8 @@ Turn open Google Maps results into a local business lead list and find highly ra
 
 **[Install Free on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/acmbhliipehhfbcnlponfjbmobbpkfcc)** &nbsp;&nbsp;·&nbsp;&nbsp; **[Unlock Pro Lifetime on Payhip ($29 one-time)](https://payhip.com/b/MBCyg)**
 
+One-time lifetime purchase. Works across Chrome, Edge, and Firefox. Pure offline activation. For personal use across your own browsers.
+
 [Screenshots](#screenshots) · [Free vs. Pro](#free-vs-pro-one-time-lifetime) · [How It Works](#how-it-works-3-steps) · [Privacy](#100-local-privacy-architecture) · [FAQ](#faq)
 
 ## Screenshots
